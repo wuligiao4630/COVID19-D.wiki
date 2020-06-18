@@ -9,7 +9,6 @@ fileobj = open("test.csv", "r") #This means it tells the laptop to open the file
 datalist = fileobj.readlines #This will automatically make the laptop to read all of the lines of "test.csv" except for the first line.
 fileobj.close()#close the file
 #print datalist(We can comment this line out since it's only used to test the code above when we first wrote them)
-
 conflist = []#To create an empty list of people who were confirmed with COVID-19
 for country in datalist:
     #print(country)#Again, this is commented because it's only used for testing
