@@ -3,6 +3,7 @@
  3. csv = comma separated values and json = javascript object notation
  4. We also created a new file on IDLE and it's used to transform the csv to json.
 Below is a detailed explanation of the code "csv2json":
+
 '''
 fileobj = open("test.csv", "r") #This means it tells the laptop to open the file "test.csv" and read it.
 datalist = fileobj.readlines #This will automatically make the laptop to read all of the lines of "test.csv" except for the first line.
@@ -22,3 +23,4 @@ for country in datalist:
     fileout = open("test.js", "w")#open test.js, and command it to write
     fileout.write("data=" + str(conflist))#write "data=" and the number form of conflist
     fileout.close()#close the file
+'''
