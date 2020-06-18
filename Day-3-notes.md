@@ -38,4 +38,3 @@ Below is a detailed explanation of what each step means for the html code in Bra
     </body>
 
 </html>
-'''
