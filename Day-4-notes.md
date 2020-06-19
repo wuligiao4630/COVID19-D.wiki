@@ -84,3 +84,16 @@
 
 </html>
 '''
+* the class of "brand logo" is just what it literally is, and we can also create a logo by ourselves, but it will be a little bit harder.
+* badge is the "floating 3d" button, and in Google, sometimes it's an add button.
+* "right hide-med-and-down": it means the buttons on the right top side will disappear when the website's width is at a certain length.
+* Next, we created a lot of classes. For example, "page-footer", "row", "column" and so on.
+'''
+<div class="row">
+          <div class="col s12 m3 l3 red">List</div>
+          <div class="col s12 m6 l6 orange">Map</div>
+          <div class="col s12 m3 l3 yellow">Graph</div>
+        </div>
+'''
+* Here, this means that the middle column will always be the widest no matter how big the website or the screen is. 
+* We can also use rows and columns to organize the footer, but usually in the footer, there will be the copyright. In this code, we have a 2014 copyright text.
