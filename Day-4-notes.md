@@ -87,7 +87,6 @@
 * badge is the "floating 3d" button, and in Google, sometimes it's an add button.
 * "right hide-med-and-down": it means the buttons on the right top side will disappear when the website's width is at a certain length.
 * Next, we created a lot of classes. For example, "page-footer", "row", "column" and so on.
-'''
 <div class="row">
           <div class="col s12 m3 l3 red">List</div>
           <div class="col s12 m6 l6 orange">Map</div>
