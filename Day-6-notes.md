@@ -11,4 +11,3 @@ if x > 0 {
 }
 '''
 * It should print gt because 5>0.
-
